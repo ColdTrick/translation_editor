@@ -3,6 +3,7 @@
 namespace ColdTrick\TranslationEditor\Rest;
 
 use ColdTrick\TranslationEditor\PluginTranslation;
+use Elgg\Exceptions\Http\BadRequestException;
 use Elgg\Exceptions\InvalidArgumentException;
 
 /**
@@ -21,7 +22,7 @@ class GetTranslations {
 	public function __invoke(string $language, array $plugins): \GenericResult {
 		$available_languages = translation_editor_get_available_languages();
 		if (!in_array($language, $available_languages)) {
-			return new \ErrorResult(elgg_echo('translation_editor:api:get_translations:error:language'));
+			throw new BadRequestException(elgg_echo('translation_editor:api:get_translations:error:language'));
 		}
 		
 		$result = [];
