@@ -1,6 +1,10 @@
 Version history
 ===============
 
+15.0 (2026-12-17):
+
+- changed: minimal Elgg requirement set to 7.1
+
 14.0.7 (2026-11-12):
 
 - several small chores/fixes

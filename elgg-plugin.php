@@ -9,7 +9,7 @@ require_once(__DIR__ . '/lib/functions.php');
 
 return [
 	'plugin' => [
-		'version' => '14.0.7',
+		'version' => '15.0',
 	],
 	'bootstrap' => Bootstrap::class,
 	'actions' => [
